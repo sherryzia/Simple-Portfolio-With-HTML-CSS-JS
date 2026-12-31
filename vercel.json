@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "shaheerziaportfolio.vercel.app" }],
+      "destination": "https://www.shaheerzia.dev/:path*",
+      "permanent": true
+    }
+  ]
+}

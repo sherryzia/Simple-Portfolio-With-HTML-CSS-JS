@@ -1,0 +1,16 @@
+# Shaheer Zia Qazi
+
+> Shaheer Zia Qazi (also known as Shaheer Zia) is an AI engineer and full stack mobile and web developer from Rawalpindi, Pakistan. He works remotely as a Full Stack Mobile & Web AI Engineer at Blackstone Data AI.
+
+## Pages
+
+- [Home](https://www.shaheerzia.dev/): profile, experience, projects and contact form
+- [AI engineer](https://www.shaheerzia.dev/ai-engineer): voice agents, chatbots and CRM automation work
+- [Flutter developer](https://www.shaheerzia.dev/flutter-developer): Android and iOS app work
+- [Blackstone Data AI](https://www.shaheerzia.dev/blackstone-data-ai): work on PiSuite, FranAgent and PiSign
+- [ZenCloud Technologies](https://www.shaheerzia.dev/zencloud-technologies): work on AfriStich, VuPoP, LoopedIn and Subterraneous
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/shaheerziaqazi/)
+- [GitHub](https://github.com/sherryzia)

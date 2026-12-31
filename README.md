@@ -8,7 +8,7 @@
 shaheerzia22@gmail.com  
 [LinkedIn](https://linkedin.com/in/shaheerziaqazi)  
 [GitHub](https://github.com/sherryzia)  
-[Portfolio](https://shaheerziaportfolio.vercel.app/)  
+[Portfolio](https://www.shaheerzia.dev/)  
 House# 32-F, Street 3, Safari Villas 1, Bahria Town, Rawalpindi
 
 ---

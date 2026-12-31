@@ -20,13 +20,13 @@ const projectsData = [
   {
     title: "Interactive Speech Therapist",
     subtitle: "Android App",
-    imageSrc: "image/feature_graphics/ist.png",
+    imageSrc: "image/feature_graphics/ist.webp",
     description: "AI-powered speech therapy mobile app with real-time speech assessment, breathing exercises, word repetition, yoga-based exercises, chatbot support, community chat, educational resources, and therapist locator.",
     detailedDescription: "Interactive Speech Therapist is an AI-powered Android application developed as my final year project to assist users with speech difficulties. It includes real-time speech assessment, breathing exercises, word repetition, yoga-based exercises, an AI chatbot, community chat, educational resources, therapist locator, and Firebase-backed authentication, database, and storage. The project secured 2nd position in the final year project showcase.",
     githubLink: "",
     liveLink: "",
     images: [
-      "image/feature_graphics/ist.png",
+      "image/feature_graphics/ist.webp",
       "image/ist.jpg", // Replace with additional screenshots
       // "image/ist.jpg"  // Replace with additional screenshots
     ]
@@ -34,48 +34,48 @@ const projectsData = [
 {
   title: "Quran Companion",
   subtitle: "Android App",
-  imageSrc: "image/feature_graphics/QuranApp.png",
+  imageSrc: "image/feature_graphics/QuranApp.webp",
   description: "Taqwa Companion is a complete Islamic lifestyle app with Quran, audio Quran, translations, Hadith, daily duas, prayer timings, Qibla finder, Asma ul Husna, Islamic calendar, notifications, and polished mobile UI.",
   detailedDescription: "Taqwa Companion is a full Islamic lifestyle mobile application built with Flutter, Firebase, GetX, FCM, audio playback, and Play Console deployment support. It includes Quran reading, audio Quran, translations, Hadith, daily duas, prayer timings, Qibla finder, Asma ul Husna, Islamic calendar, notifications, API-based religious content, and updates for modern Android requirements including Android 15 edge-to-edge support.",
   githubLink: "",
   liveLink: "",
   images: [
-    "image/feature_graphics/QuranApp.png",
-    // "image/feature_graphics/QuranApp.png",
-    // "image/feature_graphics/QuranApp.png",
-    // "image/feature_graphics/QuranApp.png",
+    "image/feature_graphics/QuranApp.webp",
+    // "image/feature_graphics/QuranApp.webp",
+    // "image/feature_graphics/QuranApp.webp",
+    // "image/feature_graphics/QuranApp.webp",
   ]
 },
 
 {
   title: "Grato App",
   subtitle: "Android/iOS App",
-  imageSrc: "image/feature_graphics/GratoApp.png",
+  imageSrc: "image/feature_graphics/GratoApp.webp",
   description: "Grato is a corporate recognition and awards app with employee appreciation, awards, role-based access, filtering, real-time interactions, deep linking, and push notifications.",
   detailedDescription: "Grato is a Flutter app built with Supabase, GetX, deep linking, and FCM. It supports corporate appreciation flows, awards, role-based access, filtering, real-time interactions, and daily, weekly, monthly, quarterly, and yearly award experiences with notifications.",
   githubLink: "",
   liveLink: "",
   images: [
-    "image/feature_graphics/GratoApp.png",
-    // "image/feature_graphics/GratoApp.png",
-    // "image/feature_graphics/GratoApp.png",
-    // "image/feature_graphics/GratoApp.png",
+    "image/feature_graphics/GratoApp.webp",
+    // "image/feature_graphics/GratoApp.webp",
+    // "image/feature_graphics/GratoApp.webp",
+    // "image/feature_graphics/GratoApp.webp",
   ]
 },
   
   {
     title: "SwimStrive App",
     subtitle: "Android/iOS App",
-    imageSrc: "image/feature_graphics/SwimStrive.png",
+    imageSrc: "image/feature_graphics/SwimStrive.webp",
     description: "SwimStrive is a performance and training platform for swimmers, athletes, and coaches with athlete/coach roles, AI workouts, workout libraries, video analysis, journaling, plans, and performance tracking.",
     detailedDescription: "SwimStrive is a Flutter-based training platform using Firebase, Supabase, GetX, FCM, and Stripe. It includes athlete and coach roles, AI workouts, manual workouts, stretching workouts, workout library, video analysis, journal, plans store, performance tracking, notifications, and payment flows.",
     githubLink: "",
     liveLink: "",
     images: [
-      "image/feature_graphics/SwimStrive.png",
-      // "image/feature_graphics/SwimStrive.png",
-      // "image/feature_graphics/SwimStrive.png",
-      // "image/feature_graphics/SwimStrive.png"
+      "image/feature_graphics/SwimStrive.webp",
+      // "image/feature_graphics/SwimStrive.webp",
+      // "image/feature_graphics/SwimStrive.webp",
+      // "image/feature_graphics/SwimStrive.webp"
     ]
 },
 
@@ -96,13 +96,13 @@ const projectsData = [
 {
   title: "Welsh Heritage App",
   subtitle: "Android Application",
-  imageSrc: "image/feature_graphics/Welsh.png",
+  imageSrc: "image/feature_graphics/Welsh.webp",
   description: "An immersive Android app showcasing the rich history and culture of Wales, with interactive museum and heritage site details.",
   detailedDescription: "The Welsh Heritage App is an immersive Android application that celebrates the rich history and culture of Wales. Explore iconic museums and heritage sites with detailed descriptions, 360-degree virtual tours, and bilingual support. The app enhances user engagement with search functionality, dynamic content, and seamless navigation.",
   githubLink: "",
   liveLink: "",
   images: [
-    "image/feature_graphics/Welsh.png",
+    "image/feature_graphics/Welsh.webp",
     "image/WelshHeritage.jpg", // Replace with additional screenshots
     // "image/WelshHeritage.jpg"  // Replace with additional screenshots
   ]
@@ -111,13 +111,13 @@ const projectsData = [
 {
   title: "4Us App",
   subtitle: "Community & Networking Platform",
-  imageSrc: "image/feature_graphics/4UsApp.png",
+  imageSrc: "image/feature_graphics/4UsApp.webp",
   description: "A dynamic app designed to connect people with shared interests, events, and opportunities within a vibrant community.",
   detailedDescription: "4Us is a UK-based mobile app built with Flutter, REST APIs, Firebase, Hydrated BLoC, Google Sign-In, Apple Sign-In, and maps. I worked on home, notifications, organizer profile, business profile, maps, registration flows, authentication debugging, APNs, and API integrations.",
   githubLink: "",
   liveLink: "",
   images: [
-    "image/feature_graphics/4UsApp.png",
+    "image/feature_graphics/4UsApp.webp",
     // "image/4UsApp_Screenshot1.jpg", // Replace with additional screenshots
     // "image/4UsApp_Screenshot2.jpg"  // Replace with additional screenshots
   ]
@@ -282,6 +282,42 @@ const projectsData = [
 // Make the projectsData array available globally
 window.projectsData = projectsData;
 
+// Card markup. Also used by tools/build-seo.mjs to write the cards into index.html,
+// so crawlers that do not run JavaScript can still read every project.
+window.renderProjectCard = (project) => `
+        <div class="projects__image">
+          <img
+            src="${project.imageSrc}"
+            alt="${project.title}, ${project.subtitle} project by Shaheer Zia Qazi"
+            class="projects__img"
+            width="1280"
+            height="720"
+            loading="lazy"
+          />
+          ${project.liveLink ? `
+          <a href="${project.liveLink}" class="projects__button button" target="_blank" rel="noopener" aria-label="${project.title} website link">
+            <i class="fa-solid fa-square-arrow-up-right"></i>
+          </a>` : ''}
+        </div>
+
+        <div class="projects__content">
+          <p class="projects__subtitle">${project.subtitle}</p>
+          <h3 class="projects__title">${project.title}</h3>
+
+          <p class="projects__description">
+            ${project.description}
+          </p>
+        </div>
+
+        ${project.githubLink ? `
+        <div class="projects__buttons">
+          <a href="${project.githubLink}" target="_blank" rel="noopener" class="projects__link" aria-label="${project.title} github link">
+            <i class="fa-brands fa-github"></i> View
+          </a>
+        </div>
+        ` : ''}
+      `;
+
 window.initProjects = function() {
   // DOM Elements
   const projectsContainer = document.querySelector('.projects__container');
@@ -299,40 +335,7 @@ window.initProjects = function() {
       projectCard.className = 'projects__card';
       projectCard.setAttribute('data-project-index', index);
       
-      // Create card HTML with properly wrapped <a> tags
-      projectCard.innerHTML = `
-        <div class="projects__image">
-          <img
-            src="${project.imageSrc}"
-            alt="${project.title}"
-            class="projects__img"
-            width="100%"
-            height="100%"
-            loading="lazy"
-          />
-          ${project.liveLink ? `
-          <a href="${project.liveLink}" class="projects__button button" target="_blank" aria-label="${project.title} website link">
-            <i class="fa-solid fa-square-arrow-up-right"></i>
-          </a>` : ''}
-        </div>
-
-        <div class="projects__content">
-          <h3 class="projects__subtitle">${project.subtitle}</h3>
-          <h2 class="projects__title">${project.title}</h2>
-
-          <p class="projects__description">
-            ${project.description}
-          </p>
-        </div>
-
-        ${project.githubLink ? `
-        <div class="projects__buttons">
-          <a href="${project.githubLink}" target="_blank" class="projects__link" aria-label="${project.title} github link">
-            <i class="fa-brands fa-github"></i> View
-          </a>
-        </div>
-        ` : ''}
-      `;
+      projectCard.innerHTML = window.renderProjectCard(project);
       
       projectsContainer.appendChild(projectCard);
     });
