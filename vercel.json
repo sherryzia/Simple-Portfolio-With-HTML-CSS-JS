@@ -1,19 +1,39 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "shaheerziaportfolio.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "shaheerziaportfolio.vercel.app"
+        }
+      ],
       "destination": "https://www.shaheerzia.dev/",
       "permanent": true
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "shaheerziaportfolio.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "shaheerziaportfolio.vercel.app"
+        }
+      ],
       "destination": "https://www.shaheerzia.dev/:path*",
       "permanent": true
+    },
+    {
+      "source": "/:page(ai-engineer|flutter-developer|blackstone-data-ai|zencloud-technologies).html",
+      "destination": "/:page",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/:page(ai-engineer|flutter-developer|blackstone-data-ai|zencloud-technologies)",
+      "destination": "/:page.html"
     }
   ]
 }
